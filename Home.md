@@ -1,7 +1,7 @@
 Welcome to the bylickilabs wiki!
 
 Bylicki Thorsten is a HOBBYIST in the areas of Application Development, System Integration, 
-Media Informatics, Business Informatics and Graphic Design. 
+Media Informatics, and Business Informatics. 
 He is an expert in computer security in computer systems and Networks. 
 
 He was born on March 17th, 1982 in Germany, where he currently lives. 
