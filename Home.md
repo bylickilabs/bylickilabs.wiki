@@ -16,10 +16,11 @@ From time to time it can happen that he does crazy things. But most of all he is
 
 A quote after he lives is: Full throttle through the wall instead of just against it.
 
-|Qualifications|
+|Qualifications 2012 - 2021|
 |---|
 
 |![10](https://user-images.githubusercontent.com/109308073/204140821-dafa61d5-c5ce-433d-bcd7-e0b9b8e0f39b.jpg)|![11](https://user-images.githubusercontent.com/109308073/204140848-29f89d87-bb1d-45f8-b778-f49789dd2d62.jpg)|![12](https://user-images.githubusercontent.com/109308073/204140877-cf6cf43a-233d-4d0e-bac5-7cc5a6f956b8.jpg)|![13](https://user-images.githubusercontent.com/109308073/204140911-029079ff-8786-454a-b711-605d95ea965e.jpg)|![14](https://user-images.githubusercontent.com/109308073/204140938-76ffded3-4e72-4fea-ab6a-8e3b9cde22de.jpg)|
 |---|---|---|---|---|
+
 
 
